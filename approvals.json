@@ -2,7 +2,7 @@
   "version": 1,
   "schema": "universal-approval-v1",
   "app_id": "fs-browser",
-  "updated_at": "2026-12-10T21:09:45.428Z",
+  "updated_at": "2026-12-18T23:58:57.140Z",
   "licenses": [
     {
       "id": "bd996283-e333-4a4c-8115-2addee14567a",
@@ -52,7 +52,18 @@
       "expiry": "",
       "max_devices": 1,
       "created_at": "2026-12-10T21:09:45.428Z"
+    },
+    {
+      "id": "5e748676-6441-4c89-8f5c-b9e029b50b66",
+      "serial": 5,
+      "label": "#5 - kalim gostrem",
+      "key_hash": "be94fa22915bbb042fe7966443fd2466a6ecab71933f9a277207c3335bef7f61",
+      "fingerprint_hash": "b316642a581bf7c28fad8fdeea7525050da1d5994934b0a3ec1f9d691c205da8",
+      "status": "active",
+      "expiry": "",
+      "max_devices": 1,
+      "created_at": "2026-12-18T23:58:57.140Z"
     }
   ],
-  "next_license_serial": 5
+  "next_license_serial": 6
 }
