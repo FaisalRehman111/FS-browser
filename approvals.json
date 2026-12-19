@@ -2,7 +2,7 @@
   "version": 1,
   "schema": "universal-approval-v1",
   "app_id": "fs-browser",
-  "updated_at": "2026-12-18T23:58:57.140Z",
+  "updated_at": "2026-12-19T08:47:44.853Z",
   "licenses": [
     {
       "id": "bd996283-e333-4a4c-8115-2addee14567a",
@@ -63,7 +63,18 @@
       "expiry": "",
       "max_devices": 1,
       "created_at": "2026-12-18T23:58:57.140Z"
+    },
+    {
+      "id": "5d0d4ac1-da9e-4b0c-934e-ca9903c3e526",
+      "serial": 6,
+      "label": "#6",
+      "key_hash": "0b68c9a11d502db872a9445c59b0e7909328b66e488ab54f6e1facf9282cf954",
+      "fingerprint_hash": "89a5893755e1b6f77545c72a5980391cc2f06cafb20b5302dce99cbd9d349c41",
+      "status": "active",
+      "expiry": "",
+      "max_devices": 1,
+      "created_at": "2026-12-19T08:47:44.852Z"
     }
   ],
-  "next_license_serial": 6
+  "next_license_serial": 7
 }
